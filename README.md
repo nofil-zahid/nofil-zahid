@@ -35,71 +35,14 @@ architecture: ["Multi-Tenant SaaS", "Event-Driven & REST APIs", "Cloud-Native & 
 philosophy: "Automate repetitive workflows, enforce reliability, and ship maintainable systems."
 ```
 
-I design, build, and operate software across the entire delivery lifecycle—from **backend architecture and multi-tenant SaaS platforms** to **containerization, CI/CD pipelines, Kubernetes orchestration, GitOps, and production observability**.
+I design, build, and operate software across the entire delivery lifecycle—from **modern frontend & mobile apps, backend APIs, and multi-tenant SaaS platforms** to **Docker containerization, CI/CD pipelines, Kubernetes & Helm orchestration, Argo CD GitOps, IaC, and Prometheus/Grafana/Loki observability**.
 
-- **`[BUILD]`** Architecting full-stack applications, SaaS platforms, and modular business systems
-- **`[API & DATA]`** Designing resilient REST APIs, relational/document schemas, and real-time services
-- **`[SECURITY]`** Implementing multi-tenant isolation, RBAC, authentication, and authorization flows
-- **`[CONTAINERS]`** Packaging workloads with Docker and standardizing runtime environments
-- **`[DELIVERY]`** Automating build, test, and release lifecycles via CI/CD and GitOps workflows
-- **`[ORCHESTRATION]`** Managing Kubernetes clusters, Helm releases, and Infrastructure as Code
-- **`[OBSERVABILITY]`** Instrumenting metrics, centralized logging, dashboards, and proactive alerting
-- **`[INFRASTRUCTURE]`** Administering Linux servers, reverse proxies, and high-availability deployments
-
----
-
-## `> ./inspect --domains`
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3><code>0 // FULL_STACK_ENGINEERING</code></h3>
-      <ul>
-        <li>Modern frontend architecture & UI engineering</li>
-        <li>Backend service & REST API design</li>
-        <li>Database modeling, indexing & integration</li>
-        <li>Authentication, RBAC & tenant authorization</li>
-        <li>Real-time communication & event workflows</li>
-        <li>End-to-end business logic implementation</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3><code>1 // SOFTWARE_ARCHITECTURE</code></h3>
-      <ul>
-        <li>Multi-tenant SaaS data & schema isolation</li>
-        <li>Dynamic tenant resolution & request routing</li>
-        <li>Modular, domain-driven codebases</li>
-        <li>Service-oriented & decoupled architectures</li>
-        <li>High-throughput, scalable backend design</li>
-        <li>Maintainable, production-hardened systems</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><code>2 // DEVOPS_&_INFRASTRUCTURE</code></h3>
-      <ul>
-        <li>Automated CI/CD build & release pipelines</li>
-        <li>Multi-stage containerization with Docker</li>
-        <li>Kubernetes workload orchestration & Helm</li>
-        <li>Declarative GitOps delivery with Argo CD</li>
-        <li>Infrastructure as Code (IaC) provisioning</li>
-        <li>Linux server administration & networking</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3><code>3 // RELIABILITY_&_OBSERVABILITY</code></h3>
-      <ul>
-        <li>Metrics collection & alerting with Prometheus</li>
-        <li>Dashboards & telemetry with Grafana</li>
-        <li>Centralized log aggregation with Loki</li>
-        <li>Infrastructure health & resource monitoring</li>
-        <li>Structured logging & root-cause debugging</li>
-        <li>Zero-downtime deployment reliability</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+- **`[BUILD & UI]`** Architecting full-stack web and mobile apps with React, Next.js, React Native, Expo, Tailwind CSS, and Framer Motion
+- **`[API & STATE]`** Building REST & GraphQL services with Node.js, NestJS, Express, Socket.IO, Redux/RTK Query, and TanStack Query
+- **`[DATA & AUTH]`** Modeling PostgreSQL, MySQL, Redis, and Firebase with Prisma/Sequelize, JWT, Passport.js, RBAC, and tenant isolation
+- **`[CONTAINERS & GITOPS]`** Packaging workloads with Docker and automating deployments via GitHub Actions, Jenkins, Kubernetes, Helm, and Argo CD
+- **`[IAC & LINUX]`** Provisioning and administering infrastructure with Terraform, Ansible, Linux, Nginx, and Apache
+- **`[OBSERVABILITY]`** Instrumenting metrics, dashboards, and centralized logs with Prometheus, Grafana, and Loki
 
 ---
 
