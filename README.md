@@ -1,59 +1,151 @@
 # Hi, I'm Nofil Zahid 👋
 
-### Full Stack Engineer | Turning Ideas into Reality
+<div align="center">
 
-## 💫 About Me:
-💻 Full Stack Software Engineer  
-📍 Lahore, Pakistan  
+### Full Stack & DevOps Engineer
+#### Building Scalable Applications, Infrastructure & Automated Delivery Pipelines
 
-I specialize in building **scalable full-stack applications**, **multi-tenant SaaS systems**, and **high-performance web platforms** using modern JavaScript technologies.
+<p>
+  <a href="https://nofil-web-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0df259?style=flat&logo=vercel&logoColor=black" alt="Portfolio" />
+  </a>
+  <a href="https://github.com/nofil-zahid">
+    <img src="https://img.shields.io/badge/GitHub-Nofil%20Zahid-181717?style=flat&logo=github" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/nofil-zahid/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <img src="https://img.shields.io/badge/Location-Lahore%2C%20Pakistan-2ea44f?style=flat&logo=googlemaps&logoColor=white" alt="Location" />
+</p>
 
-My focus is on **clean architecture, performance, and developer-friendly systems**.
+</div>
 
-## 💻 Tech Stack Manifest
+---
 
-### 🖥 Core_Languages
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+## 👨‍💻 About Me
 
-### ⚙️ Backend_Architecture (Server-Side Logic)
-![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![REST API](https://img.shields.io/badge/REST-02569B?style=for-the-badge&style=for-the-badge)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
-![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=sequelize&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
-![Passport](https://img.shields.io/badge/Passport-34E27A?style=for-the-badge&logo=passport&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socket.io&logoColor=white)
+I'm a **Full Stack & DevOps Engineer** focused on building scalable software systems, backend architectures, and reliable deployment infrastructure.
 
-### 🧠 State_&_Data_Synchronization
-![TanStack Query](https://img.shields.io/badge/-TanStack%20Query-FF4154?style=for-the-badge&logo=react-query&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-![RTK Query](https://img.shields.io/badge/-RTK%20Query-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+I work across the software development lifecycle, from designing application architecture and developing business functionality to containerization, CI/CD automation, infrastructure management, deployment, and monitoring.
 
-### 🎨 Frontend_UI_Architecture
-![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-black?style=for-the-badge&logo=framer&logoColor=white)
+My approach is centered around **solving real business problems, building maintainable systems, automating repetitive processes, and improving application reliability and scalability**.
 
-### 🗄️ Databases_&_Caching
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34)
+- 🏗️ Building full-stack applications, SaaS platforms, and business solutions
+- ⚙️ Developing backend services, REST APIs, and scalable application architectures
+- 🔐 Implementing multi-tenant architectures, authentication, authorization, and access control
+- 🐳 Containerizing applications and managing deployment environments
+- 🚀 Automating software delivery through CI/CD and GitOps workflows
+- ☸️ Working with Kubernetes, Helm, and application orchestration
+- 📊 Exploring observability through metrics, monitoring, dashboards, and alerting
+- 🛠️ Managing Linux-based environments, infrastructure, and deployment workflows
 
-### 📱 Mobile_Logic_Abstraction
-![React Native](https://img.shields.io/badge/React_Native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Expo](https://img.shields.io/badge/Expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37)
+---
 
-### 🛠 System_Control_Tools
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-![Babel](https://img.shields.io/badge/Babel-F9DC3e?style=for-the-badge&logo=babel&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+## 🧩 Engineering Domains
 
-> ⚡ *Made with 💻 by [Nofil Zahid](https://github.com/nofil-zahid)*
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💻 Full Stack Engineering</h3>
+      <ul>
+        <li>Modern frontend architecture</li>
+        <li>Backend development & API design</li>
+        <li>Database design & integration</li>
+        <li>Authentication & authorization</li>
+        <li>Real-time application development</li>
+        <li>Business workflow implementation</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏗️ Software Architecture</h3>
+      <ul>
+        <li>Multi-tenant SaaS systems</li>
+        <li>Tenant isolation & routing</li>
+        <li>Modular application architecture</li>
+        <li>Service-oriented systems</li>
+        <li>Scalable backend design</li>
+        <li>Maintainable software solutions</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚀 DevOps & Infrastructure</h3>
+      <ul>
+        <li>CI/CD pipeline automation</li>
+        <li>Containerization with Docker</li>
+        <li>Kubernetes orchestration</li>
+        <li>GitOps with Argo CD</li>
+        <li>Infrastructure as Code</li>
+        <li>Linux & server administration</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 Reliability & Observability</h3>
+      <ul>
+        <li>Metrics collection & monitoring</li>
+        <li>Dashboards & visualization</li>
+        <li>Application observability</li>
+        <li>Infrastructure monitoring</li>
+        <li>Logging & troubleshooting</li>
+        <li>Deployment reliability</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
+---
+
+## 🚀 What I Build
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏢 SaaS & Enterprise Platforms</h3>
+      <p>Multi-tenant applications, operational platforms, subscription systems, client onboarding, audit management, insurance workflows, and workforce solutions.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ Backend & Distributed Systems</h3>
+      <p>REST APIs, service integrations, business logic, database-driven applications, authentication systems, and real-time functionality.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🐳 Containerized Applications</h3>
+      <p>Containerizing services, managing application environments, building deployment configurations, and working with container orchestration.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔄 DevOps & Delivery Automation</h3>
+      <p>CI/CD pipelines, automated builds, deployment workflows, GitOps practices, infrastructure automation, and streamlined software delivery.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>☸️ Cloud-Native Infrastructure</h3>
+      <p>Kubernetes workloads, Helm-based deployments, infrastructure configuration, Linux environments, and cloud infrastructure workflows.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 Monitoring & Reliability</h3>
+      <p>Metrics, dashboards, monitoring, observability, infrastructure visibility, troubleshooting, and application health awareness.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🤝 Let's Connect
+
+I'm open to collaborating on software engineering, backend development, SaaS platforms, DevOps automation, cloud infrastructure, and technically challenging projects.
+
+<p align="center">
+  <a href="https://github.com/nofil-zahid">GitHub</a> &nbsp;•&nbsp;
+  <a href="https://www.linkedin.com/in/nofil-zahid/">LinkedIn</a>
+</p>
+
+<p align="center">
+  <i>Engineering solutions. Automating delivery. Building systems that scale.</i>
+</p>
+
+<p align="center">
+  <sub>Made with 💻 by Nofil Zahid</sub>
+</p>
