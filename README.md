@@ -1,7 +1,7 @@
 <div align="center">
 
   <a href="https://nofil-web-portfolio.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1600&pause=500&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=false&width=1050&height=95&lines=%3E+whoami_;Nofil+Zahid+%7C+Full+Stack+%26+DevOps+Engineer" alt="Nofil Zahid - Full Stack & DevOps Engineer" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=35&duration=1000&pause=50&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=false&width=1050&height=95&lines=%3E+whoami_;Nofil+Zahid+%7C+Full+Stack+%26+DevOps+Engineer" alt="Nofil Zahid - Full Stack & DevOps Engineer" />
   </a>
 
   <p>
@@ -12,16 +12,16 @@
 
   <p>
     <a href="https://nofil-web-portfolio.vercel.app/">
-      <img src="https://img.shields.io/badge/PORTFOLIO-LAUNCH_APP-38bdf8?style=for-the-badge&logo=vercel&logoColor=38bdf8&labelColor=0d1117" alt="Portfolio" />
+      <img src="https://img.shields.io/badge/PORTFOLIO-LAUNCH_APP-326CE5?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117" alt="Portfolio" />
     </a>
     <a href="https://github.com/nofil-zahid">
-      <img src="https://img.shields.io/badge/GITHUB-@NOFIL--ZAHID-38bdf8?style=for-the-badge&logo=github&logoColor=38bdf8&labelColor=0d1117" alt="GitHub" />
+      <img src="https://img.shields.io/badge/GITHUB-@NOFIL--ZAHID-326CE5?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="GitHub" />
     </a>
     <a href="https://www.linkedin.com/in/nofil-zahid/">
-      <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-38bdf8?style=for-the-badge&logo=linkedin&logoColor=38bdf8&labelColor=0d1117" alt="LinkedIn" />
-    </a>
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-326CE5?style=for-the-badge&logoColor=white&labelColor=0d1117" alt="LinkedIn" />
+  </a>
     <a href="https://x.com/nofil_zahid">
-      <img src="https://img.shields.io/badge/X-@NOFIL__ZAHID-38bdf8?style=for-the-badge&logo=x&logoColor=38bdf8&labelColor=0d1117" alt="X (Twitter)" />
+      <img src="https://img.shields.io/badge/X-@NOFIL__ZAHID-326CE5?style=for-the-badge&logo=x&logoColor=white&labelColor=0d1117" alt="X (Twitter)" />
     </a>
   </p>
 
@@ -29,12 +29,12 @@
 
 ---
 
-## `> cat ./about_me.md`
+### `> cat ./about_me.md`
 
 ```yaml
 engineer: "Nofil Zahid"
 role: "Full Stack & DevOps Engineer"
-architecture: ["Multi-Tenant SaaS", "Event-Driven & REST APIs", "Cloud-Native & GitOps"]
+architecture: ["Multi-Tenant SaaS", "Micro-Services Architecture", "Cloud-Native Infrastructure"]
 philosophy: "Automate repetitive workflows, enforce reliability, and ship maintainable systems."
 ```
 
@@ -49,7 +49,7 @@ I design, build, and operate software across the entire delivery lifecycle—fro
 
 ---
 
-## `> ./stack --dump`
+### `> ./stack --dump`
 
 <table width="100%">
   <tr>
@@ -145,7 +145,7 @@ I design, build, and operate software across the entire delivery lifecycle—fro
 
 ---
 
-## `> ./connect --open-channel`
+### `> ./connect --open-channel`
 
 Open to collaborating on **full-stack engineering, backend architecture, multi-tenant SaaS platforms, DevOps automation, and cloud-native infrastructure**.
 
