@@ -1,7 +1,7 @@
 <div align="center">
 
   <a href="https://nofil-web-portfolio.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=35&duration=1000&pause=50&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=false&width=1050&height=95&lines=%3E+whoami_;Nofil+Zahid+%7C+Full+Stack+%26+DevOps+Engineer" alt="Nofil Zahid - Full Stack & DevOps Engineer" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&duration=1000&pause=50&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=false&width=1050&height=95&lines=%3E+whoami_;Nofil+Zahid+%7C+Full+Stack+%26+DevOps+Engineer" alt="Nofil Zahid - Full Stack & DevOps Engineer" />
   </a>
 
   <p>
