@@ -14,9 +14,6 @@
     <a href="https://nofil-web-portfolio.vercel.app/">
       <img src="https://img.shields.io/badge/PORTFOLIO-LAUNCH_APP-326CE5?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117" alt="Portfolio" />
     </a>
-    <a href="https://github.com/nofil-zahid">
-      <img src="https://img.shields.io/badge/GITHUB-@NOFIL--ZAHID-326CE5?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="GitHub" />
-    </a>
     <a href="https://www.linkedin.com/in/nofil-zahid/">
     <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-326CE5?style=for-the-badge&logoColor=white&labelColor=0d1117" alt="LinkedIn" />
   </a>
@@ -152,7 +149,7 @@ Open to collaborating on **full-stack engineering, backend architecture, multi-t
 <div align="center">
   <br />
   <a href="https://nofil-web-portfolio.vercel.app/"><code>[ PORTFOLIO ]</code></a> &nbsp;•&nbsp;
-  <a href="https://github.com/nofil-zahid"><code>[ GITHUB ]</code></a> &nbsp;•&nbsp;
+  <a href="https://x.com/nofil_zahid"><code>[ X ]</code></a> &nbsp;•&nbsp;
   <a href="https://www.linkedin.com/in/nofil-zahid/"><code>[ LINKEDIN ]</code></a>
   <br /><br />
   <sub><code>EOF // Engineering solutions. Automating delivery. Building systems that scale.</code></sub>
